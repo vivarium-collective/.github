@@ -7,7 +7,7 @@
   &nbsp;·&nbsp;
   <a href="https://vivarium-collective.github.io/viva-docs/tutorials/#code-tutorials"><b>Code Tutorials →</b></a>
   &nbsp;·&nbsp;
-  <a href="https://vivaworkbench.org/"><b>VivaWorkbench Hub →</b></a>
+  <a href="https://vivaworkbench.org/"><b>VivaWorkbench →</b></a>
   &nbsp;·&nbsp;
   <a href="https://vivariumlab.com/"><b>Vivarium Lab →</b></a>
 </p>
@@ -24,9 +24,8 @@ explicit, checkable interfaces, so new science is a *new study*, not a patch to 
 
 ### 📖 [The Vivarium Users Guide](https://vivarium-collective.github.io/viva-docs/)
 
-The comprehensive guide to the whole ecosystem — foundations, building & running models,
+The guide to the whole ecosystem — foundations, building & running models,
 turning runs into evidence, and a full reference. Includes a [quick start](https://vivarium-collective.github.io/viva-docs/quickstart/),
-an [interactive bigraph explorer](https://vivarium-collective.github.io/viva-docs/explore/),
 and a [searchable module catalog](https://vivarium-collective.github.io/viva-docs/catalog/).
 
 ## The stack
