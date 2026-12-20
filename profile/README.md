@@ -3,13 +3,13 @@
 <p align="center"><em>Compose integrative multiscale models of living systems.</em></p>
 
 <p align="center">
-  <a href="https://vivarium-collective.github.io/viva-docs/"><b>📖 Read the Users Guide →</b></a>
+  <a href="https://vivarium-collective.github.io/viva-docs/"><b>Users Guide →</b></a>
   &nbsp;·&nbsp;
-  <a href="https://vivarium-collective.github.io/viva-docs/tutorials/#code-tutorials"><b>🧑‍💻 Code Tutorials →</b></a>
+  <a href="https://vivarium-collective.github.io/viva-docs/tutorials/#code-tutorials"><b>Code Tutorials →</b></a>
   &nbsp;·&nbsp;
-  <a href="https://vivaworkbench.org/"><b>🌐 Workbench Hub →</b></a>
+  <a href="https://vivaworkbench.org/"><b>VivaWorkbench Hub →</b></a>
   &nbsp;·&nbsp;
-  <a href="https://vivariumlab.com/"><b>🔬 Vivarium Lab →</b></a>
+  <a href="https://vivariumlab.com/"><b>Vivarium Lab →</b></a>
 </p>
 
 ---
