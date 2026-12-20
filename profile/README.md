@@ -7,6 +7,10 @@
   &nbsp;·&nbsp;
   <a href="https://vivarium-collective.github.io/viva-docs/tutorials/#code-tutorials"><b>Code Tutorials →</b></a>
   &nbsp;·&nbsp;
+  <a href="https://vivarium-collective.github.io/viva-docs/quickstart/#code-tutorials"><b>Quickstart →</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://vivarium-collective.github.io/viva-docs/catalog/"><b>Catalog →</b></a>
+  &nbsp;·&nbsp;
   <a href="https://vivaworkbench.org/"><b>VivaWorkbench →</b></a>
   &nbsp;·&nbsp;
   <a href="https://vivariumlab.com/"><b>Vivarium Lab →</b></a>
@@ -17,16 +21,8 @@
 **Vivarium** is a framework for building **multiscale biological models** by composing
 independently-written simulators into one executable whole — and for turning the runs into
 **auditable scientific evidence**. Independent formalisms (ODEs, flux-balance analysis,
-PDEs, agent-based models) are wrapped as typed **Processes** and wired together through
+PDEs, agent-based models, neural networks) are wrapped as typed **Processes** and wired together through
 explicit, checkable interfaces, so new science is a *new study*, not a patch to the model.
-
-## Start here
-
-### 📖 [The Vivarium Users Guide](https://vivarium-collective.github.io/viva-docs/)
-
-The guide to the whole ecosystem — foundations, building & running models,
-turning runs into evidence, and a full reference. Includes a [quick start](https://vivarium-collective.github.io/viva-docs/quickstart/),
-and a [searchable module catalog](https://vivarium-collective.github.io/viva-docs/catalog/).
 
 ## The stack
 
